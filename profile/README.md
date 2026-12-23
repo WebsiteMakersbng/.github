@@ -1,9 +1,24 @@
 # The Website Makers
 
-We develop modern websites, e-commerce platforms, and custom business applications including ERP, CRM, HRMS and LMS solutions.
+We build websites, online stores and custom software for businesses.
 
-**Technologies:** React.js, Node.js, JavaScript, TypeScript, MySQL, PHP, WordPress and Shopify.
+[Visit thewebsitemakers.in](https://thewebsitemakers.in/)
 
-**Development process:** Requirements → Development → Testing → Deployment → Maintenance.
+## What we build
 
-**Website:** [thewebsitemakers.in](https://thewebsitemakers.in/)
+| Area | Examples |
+| --- | --- |
+| Websites | Business websites and WordPress sites |
+| E-commerce | Shopify stores, product pages and checkout integrations |
+| Business software | Enterprise resource planning (ERP), customer relationship management (CRM) and HR management systems (HRMS) |
+| Education | Learning management systems (LMS) for online courses |
+
+## How we work
+
+We start by understanding your requirements. We then develop and test the application, deploy it and maintain it after launch.
+
+## Technologies
+
+- **Frontend** — React, JavaScript and TypeScript
+- **Backend and database** — Node.js, PHP and MySQL
+- **Platforms** — WordPress and Shopify
