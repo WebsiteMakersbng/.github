@@ -1,24 +1,21 @@
 # The Website Makers
 
-We build websites, online stores and custom software for businesses.
+We build, deploy and maintain custom-coded websites, web applications and business software.
 
-[Visit thewebsitemakers.in](https://thewebsitemakers.in/)
+[Visit our website](https://thewebsitemakers.in/) | [Explore our repositories](https://github.com/WebsiteMakersbng?tab=repositories)
 
 ## What we build
 
-| Area | Examples |
-| --- | --- |
-| Websites | Business websites and WordPress sites |
-| E-commerce | Shopify stores, product pages and checkout integrations |
-| Business software | Enterprise resource planning (ERP), customer relationship management (CRM) and HR management systems (HRMS) |
-| Education | Learning management systems (LMS) for online courses |
-
-## How we work
-
-We start by understanding your requirements. We then develop and test the application, deploy it and maintain it after launch.
+- **Web applications:** Custom-coded business websites and web applications
+- **E-commerce:** Online stores, product pages and checkout integrations, including Shopify
+- **Business software:** Enterprise resource planning (ERP), customer relationship management (CRM) and HR management systems (HRMS)
+- **Education:** Learning management systems (LMS) for online courses
 
 ## Technologies
 
-- **Frontend** — React, JavaScript and TypeScript
-- **Backend and database** — Node.js, PHP and MySQL
-- **Platforms** — WordPress and Shopify
+- **Frontend:** HTML, CSS, JavaScript, TypeScript and React
+- **Backend and data:** Node.js, PHP and MySQL
+
+## How we work
+
+We start by understanding requirements, then develop and test, deploy, and maintain the solution after launch.
