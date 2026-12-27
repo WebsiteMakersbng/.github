@@ -2,7 +2,7 @@
 
 We build, deploy and maintain custom-coded websites, web applications and business software.
 
-[Visit our website](https://thewebsitemakers.in/) | [Explore our repositories](https://github.com/WebsiteMakersbng?tab=repositories)
+[Visit our website](https://thewebsitemakers.in/) | [Explore our repositories](https://github.com/WebsiteMakersbng?tab=repositories) | [LinkedIn](https://www.linkedin.com/company/thewebsitemakers/)
 
 ## What we build
 
